@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">SecureStorageLabJava</string>
+    <string name="hint_username">Nom utilisateur</string>
+    <string name="hint_token">Token (stockage chiffré uniquement)</string>
+    <string name="label_dark_theme">Thème sombre</string>
+    <string name="btn_save_prefs">Sauvegarder prefs</string>
+    <string name="btn_load_prefs">Charger prefs</string>
+    <string name="btn_save_json">Sauvegarder fichier JSON</string>
+    <string name="btn_load_json">Charger fichier JSON</string>
+    <string name="btn_clear">Effacer tout</string>
+    <string name="btn_write_cache">Écrire cache</string>
+    <string name="btn_purge_cache">Purger cache</string>
+    <string name="btn_export_external">Exporter externe</string>
+    <string name="section_prefs">Préférences</string>
+    <string name="section_files">Fichiers internes</string>
+    <string name="section_cache">Cache temporaire</string>
+    <string name="section_external">Stockage externe (app-specific)</string>
+    <string name="result_default">Les résultats s\'afficheront ici…</string>
+</resources>
